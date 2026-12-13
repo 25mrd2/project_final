@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+.stApp {
+    background: #10141b;
+    color: #e8e3d9;
+    font-family: 'DM Sans', sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif !important;
+    color: #e7d6b2 !important;
+}
+
+[data-testid="stSidebar"] {
+    background: #171d27;
+    border-right: 1px solid #343c49;
+}
+
+[data-testid="stSidebar"] * {
+    color: #e5dfd4;
+}
+
+p, label, .stMarkdown {
+    color: #d3d5d9;
+}
+
+div[data-testid="stMetric"] {
+    background: #1c2430;
+    border: 1px solid #343e4c;
+    padding: 16px;
+    border-radius: 9px;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #e7d6b2;
+}
+
+.stButton > button {
+    background: #8c7046;
+    color: #fff8eb;
+    border: 1px solid #ad9063;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.stButton > button:hover {
+    background: #a48960;
+    color: white;
+    border-color: #d1b98f;
+}
+
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    background: #202936;
+    color: #e8e3d9;
+}
+
+div[data-testid="stExpander"] {
+    background: #1b232e;
+    border: 1px solid #35404d;
+    border-radius: 7px;
+}
+
+hr {
+    border-color: #39414c;
+}
+
+.banner {
+    background: linear-gradient(120deg, #202936, #151a22);
+    border: 1px solid #6b583e;
+    padding: 25px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: 42px;
+    letter-spacing: 4px;
+    margin-bottom: 0;
+}
+
+.subtitle {
+    color: #b49a70;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.evidence-card {
+    background: #202936;
+    border-left: 3px solid #a58a5d;
+    padding: 15px;
+    margin: 8px 0;
+    border-radius: 4px;
+}
+
+.small-muted {
+    color: #9ca6b3;
+    font-size: 12px;
+}
+
+.case-status {
+    color: #c5a879;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
